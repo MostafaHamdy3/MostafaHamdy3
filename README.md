@@ -4,13 +4,9 @@
 
 ### 🙋‍♂️ About Me
 
-- 💻 **React Native Developer with +2 years of experience** specializing in **React Native**, **Expo**, **JavaScript** **TypeScript**, and **NativeWind**.
-
-- 🎓 Graduated with Honors in **Computer Engineering (B.Sc.)**.
-
+- 💻 **React Native Developer with +3 years of experience** specializing in **React Native**, **Expo**, **JavaScript**, and **TypeScript**.
+- 🎓 Graduated with Excellence in **Computer Engineering**.
 - 🎨 Skilled at translating **Figma designs** into functional, cross-platform UIs, enhancing **user experience** and **business outcomes**.
-
-<br>
 
 ### 📧 Connect with Me
 [![Portfolio](https://img.shields.io/badge/-Portfolio-0077B5?style=flat&logo=&logoColor=black)](https://mostafa7amdy.netlify.app/)
@@ -18,7 +14,6 @@
 [![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mostafa44hamdy@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/-WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/201093939204)
 
-<br>
 
 ## 🛠 Tech Stack
 
@@ -73,8 +68,8 @@
 </p>
 
 <p align="center">
-    &nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=MostafaHamdy3&theme=dark&show_icons=true&locale=en" alt="MostafaHamdy3" />
+    &nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=MostafaHamdy3&theme=dark&show_icons=true&locale=en" alt="Mostafa Hamdy's Stats" />
 </p>
 
 ### 📊 Most Used Languages Card
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MostafaHamdy3&layout=compact&theme=dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MostafaHamdy3&layout=compact&theme=dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
