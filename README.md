@@ -18,7 +18,7 @@ I take iOS and Android apps from **Figma design to store release**, with **3+ ye
 
 - 📈 Contributed to a production app with **1.5M+ downloads** and **70K+ ratings**.
 - ⚡ Led performance work that cut app size by **60%** and improved performance by **45%**.
-- 🧪 Across company work and my own projects, built and maintained **110+ screens** and wrote **850+ tests**.
+- 🧪 Across company work and my own projects, built and maintained **200+ screens** and wrote **1,500+ tests**.
 - 🚀 Built and released my own apps: **Noor Al-Wahy**, on the App Store and Google Play, and **EzGot**, an Android video downloader.
 - 🎓 Computer Engineering graduate, **Excellent with Honors**.
 
@@ -32,7 +32,6 @@ I take iOS and Android apps from **Figma design to store release**, with **3+ ye
       <ul>
         <li><b>700+ downloads</b> on iOS and Android</li>
         <li>Crash-free sessions raised from 98.8% to <b>100%</b></li>
-        <li><b>350+ tests</b>, CI, and over-the-air updates</li>
       </ul>
       <p><code>Expo</code> <code>TypeScript</code> <code>Supabase</code> <code>TanStack Query</code> <code>MMKV</code> <code>Sentry</code></p>
       <p><a href="https://play.google.com/store/apps/details?id=com.mostafa7amdy.Noor_AlWahy"><img src="https://img.shields.io/badge/Google_Play-01875F?style=flat&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a> <a href="https://apps.apple.com/app/id6808768300"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=appstore&logoColor=white" alt="Download on the App Store"></a></p>
